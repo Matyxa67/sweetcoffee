@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+    <title>SweetCoffee</title>
+</head>
+<body>
+    <header>
+        <div>
+            <a href="#" class="logo">
+                <img src="logo.jpg" alt="SweetCoffee">
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="menu.html" class="nav__link">Меню</a></li>
+                    <li><a href="cart.html" class="nav__link">Корзина</a></li>
+                    <li><a href="orders.html" class="nav__link">Заказы</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+79511859609" class="phone">+7 (951) 185-96-09</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__container">
+            <div class="hero__container">
+                <p class="hero__subtitle">Добро пожаловать</p>
+                <p class="hero__title">В кофейню</p>
+                <a href="#menu.html" class="btn">Заказать кофе</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <h2 class="section-title">Наше кофе</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <div class="menu-card__img-wrapper"><img src="2222.jpg" alt=""></div>
+                    <h3 class="menu-card__title">Латте <span class="menu-card__price">199 руб</span></h3>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card__img-wrapper"><img src="3333.jpg" alt=""></div>
+                    <h3 class="menu-card__title">Капучино <span class="menu-card__price">219 руб</span></h3>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card__img-wrapper"><img src="44444.jpg" alt=""></div>
+                    <h3 class="menu-card__title">Раф <span class="menu-card__price">249 руб</span></h3>
+                </div>
+
+                <div class="menu-card">
+                    <div class="menu-card__img-wrapper"><img src="5555.jpg" alt=""></div>
+                    <h3 class="menu-card__title">Американо <span class="menu-card__price">219 руб</span></h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Попробуйте наши новинки</h2>
+            <div class="gallery">
+                <img src="23.jpg" alt="Новинка 1" class="gallery__img">
+                <img src="22.jpg" alt="Новинка 2" class="gallery__img">
+                <img src="21.jpg" alt="Новинка 3" class="gallery__img">
+                <img src="43.jpg" alt="Новинка 4" class="gallery__img">
+                <img src="34.jpg" alt="Новинка 5" class="gallery__img">
+                <img src="56.jpg" alt="Новинка 6" class="gallery__img">
+                <img src="12.jpg" alt="Новинка 7" class="gallery__img">
+                <img src="65.jpg" alt="Новинка 8" class="gallery__img">
+                <img src="68.jpg" alt="Новинка 9" class="gallery__img">
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="container about-section__container">
+            <div class="about-section__img">
+                <img src="1111.jpg" alt="Чашка кофе">
+            </div>
+            <div class="about-section__text">
+                <h2 class="about-section__title">Sweet Coffee - это уютная кофейня и хорошая атмосфера.</h2>
+                <p class="about-section__desc">Наши ценности - комфорт, скорость обслуживания, вкус и качество кофе. В нашей кофейне вы отлично можете поработать и провести деловую встречу.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <a href="#" class="logo">
+                    <img src="logo.jpg" alt="Sweet Coffee">
+                </a>
+                <ul class="footer__nav">
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+
+        <div class="footer__contacts">
+            <a href="tel:+79511859609" class="footer__phone">+7 (951) 185-96-09</a>
+            <p>Каждый день<br>с 9:00 - 22:00</p>
+        </div>
+
+        <div class="footer__form">
+            <p class="footer__form-title">Оставьте отзыв</p>
+            <form action="#">
+                <input type="text" placeholder="Ваше имя" class="form-input">
+                <input type="text" placeholder="Ваш Email" class="form-input">
+                <textarea placeholder="Ваше сообщение" class="form-textarea"></textarea>
+                <button type="submit" class="btn btn--outline">Отправить</button>
+            </form>
+        </div>
+        </div>
+    </footer>
+
+    <div id="notification">
+    <div class="notification-icon">☕</div>
+    <div class="notification-text">
+        <strong>Спасибо за отзыв!</strong>
+        <span>Желаем вам отличного дня и самого вкусного кофе!</span>
+    </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    const form = document.querySelector('.footer__form form');
+    const notification = document.getElementById('notification');
+
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            notification.classList.add('show');
+            form.reset();
+            setTimeout(function() {
+                notification.classList.remove('show');
+            }, 6000);
+        });
+    }
+});
+</script>
+</body>
+</html>

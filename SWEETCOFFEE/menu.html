@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Меню - SweetCoffee</title>
+</head>
+<body>
+    <header>
+        <div>
+            <a href="site.html" class="logo">
+                <img src="logo.jpg" alt="SweetCoffee">
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="menu.html" class="nav__link">Меню</a></li>
+                    <li><a href="cart.html" class="nav__link">Корзина</a></li>
+                    <li><a href="orders.html" class="nav__link">Заказы</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+79511859609" class="phone">+7 (951) 185-96-09</a>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <a href="site.html" class="back-link">← На главную</a>
+            <h1 class="page-title">Наше кофе</h1>
+            <p class="page-subtitle">Выберите свой идеальный напиток</p>
+            
+            <div class="page-menu-grid">
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="2222.jpg" alt="Латте"></div>
+                    <h3 class="menu-card__title">Латте <span class="menu-card__price">199 руб</span></h3>
+                </div>
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="3333.jpg" alt="Капучино"></div>
+                    <h3 class="menu-card__title">Капучино <span class="menu-card__price">219 руб</span></h3>
+                </div>
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="44444.jpg" alt="Раф"></div>
+                    <h3 class="menu-card__title">Раф <span class="menu-card__price">249 руб</span></h3>
+                </div>
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="5555.jpg" alt="Американо"></div>
+                    <h3 class="menu-card__title">Американо <span class="menu-card__price">219 руб</span></h3>
+                </div>
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="44444.jpg" alt="Флэт Уайт"></div>
+                    <h3 class="menu-card__title">Флэт Уайт <span class="menu-card__price">239 руб</span></h3>
+                </div>
+                <div class="page-menu-card">
+                    <div class="menu-card__img-wrapper"><img src="5555.jpg" alt="Эспрессо"></div>
+                    <h3 class="menu-card__title">Эспрессо <span class="menu-card__price">149 руб</span></h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <a href="site.html" class="logo">
+                    <img src="logo.jpg" alt="Sweet Coffee">
+                </a>
+                <ul class="footer__nav">
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="gallery.html">Галерея</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79511859609" class="footer__phone">+7 (951) 185-96-09</a>
+                <p>Каждый день<br>с 9:00 - 22:00</p>
+            </div>
+            <div class="footer__form">
+                <p class="footer__form-title">Оставьте отзыв</p>
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Ваше имя" class="form-input" required>
+                    <input type="email" placeholder="Ваш Email" class="form-input" required>
+                    <textarea placeholder="Ваше сообщение" class="form-textarea" required></textarea>
+                    <button type="submit" class="btn btn--outline">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <div id="notification">
+        <div class="notification-icon">☕</div>
+        <div class="notification-text">
+            <strong>Спасибо за отзыв!</strong>
+            <span>Желаем вам отличного дня и самого вкусного кофе!</span>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const form = document.querySelector('.contact-form');
+        const notification = document.getElementById('notification');
+        if (form) {
+            form.addEventListener('submit', function(e) {
+                e.preventDefault(); 
+                notification.classList.add('show');
+                form.reset();
+                setTimeout(function() { notification.classList.remove('show'); }, 6000);
+            });
+        }
+    });
+    </script>
+</body>
+</html>

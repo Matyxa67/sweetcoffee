@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="site.css">
+    <link rel="shortcut icon" href="logo.jpg" type="image/x-icon">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <title>Корзина - SweetCoffee</title>
+</head>
+<body>
+    <header>
+        <div>
+            <a href="site.html" class="logo">
+                <img src="logo.jpg" alt="SweetCoffee">
+            </a>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="menu.html" class="nav__link">Меню</a></li>
+                    <li><a href="cart.html" class="nav__link">Корзина</a></li>
+                    <li><a href="orders.html" class="nav__link">Заказы</a></li>
+                    <li><a href="contacts.html" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <a href="tel:+79511859609" class="phone">+7 (951) 185-96-09</a>
+        </div>
+    </header>
+
+    <section class="page-content">
+        <div class="container">
+            <a href="site.html" class="back-link">← На главную</a>
+            <h1 class="page-title">Соберите свой заказ</h1>
+            <p class="page-subtitle">Выберите напитки и оформите заказ за пару кликов</p>
+            
+            <div class="cart-layout">
+                <!-- Левая часть: товары -->
+                <div class="cart-products">
+                    <div class="cart-product-card">
+                        <img src="2222.jpg" alt="Латте">
+                        <h3>Латте</h3>
+                        <p class="price">199 руб</p>
+                        <button class="btn-add" data-name="Латте" data-price="199">Добавить</button>
+                    </div>
+                    <div class="cart-product-card">
+                        <img src="3333.jpg" alt="Капучино">
+                        <h3>Капучино</h3>
+                        <p class="price">219 руб</p>
+                        <button class="btn-add" data-name="Капучино" data-price="219">Добавить</button>
+                    </div>
+                    <div class="cart-product-card">
+                        <img src="44444.jpg" alt="Раф">
+                        <h3>Раф</h3>
+                        <p class="price">249 руб</p>
+                        <button class="btn-add" data-name="Раф" data-price="249">Добавить</button>
+                    </div>
+                    <div class="cart-product-card">
+                        <img src="5555.jpg" alt="Американо">
+                        <h3>Американо</h3>
+                        <p class="price">219 руб</p>
+                        <button class="btn-add" data-name="Американо" data-price="219">Добавить</button>
+                    </div>
+                    <div class="cart-product-card">
+                        <img src="44444.jpg" alt="Флэт Уайт">
+                        <h3>Флэт Уайт</h3>
+                        <p class="price">239 руб</p>
+                        <button class="btn-add" data-name="Флэт Уайт" data-price="239">Добавить</button>
+                    </div>
+                    <div class="cart-product-card">
+                        <img src="5555.jpg" alt="Эспрессо">
+                        <h3>Эспрессо</h3>
+                        <p class="price">149 руб</p>
+                        <button class="btn-add" data-name="Эспрессо" data-price="149">Добавить</button>
+                    </div>
+                </div>
+
+                <!-- Правая часть: корзина -->
+                <div class="cart-panel">
+                    <h3>Ваш заказ</h3>
+                    <ul class="cart-item-list" id="cart-list">
+                        <li class="empty-cart" style="text-align:center; padding:20px 0; color:#888;">Корзина пуста</li>
+                    </ul>
+                    <div class="cart-total-row">
+                        <span>Итого:</span>
+                        <span id="total-price">0 руб</span>
+                    </div>
+                    <button class="btn-order" id="checkout-btn">Оформить заказ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно оформления -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-content">
+            <h2>Подтвердите заказ</h2>
+            <form id="order-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Ваше имя" required id="order-name">
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Ваш телефон" required id="order-phone">
+                </div>
+                <div class="form-group">
+                    <textarea placeholder="Комментарий к заказу (необязательно)" rows="3" id="order-comment"></textarea>
+                </div>
+                <div class="form-actions">
+                    <button type="button" class="btn-cancel" id="cancel-btn">Отмена</button>
+                    <button type="submit" class="btn-submit">Отправить</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer" id="contacts">
+        <div class="container footer__container">
+            <div class="footer__info">
+                <a href="site.html" class="logo">
+                    <img src="logo.jpg" alt="Sweet Coffee">
+                </a>
+                <ul class="footer__nav">
+                    <li><a href="menu.html">Меню</a></li>
+                    <li><a href="cart.html">Корзина</a></li>
+                    <li><a href="orders.html">Заказы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div class="footer__contacts">
+                <a href="tel:+79511859609" class="footer__phone">+7 (951) 185-96-09</a>
+                <p>Каждый день<br>с 9:00 - 22:00</p>
+            </div>
+            <div class="footer__form">
+                <p class="footer__form-title">Оставьте отзыв</p>
+                <form action="#" class="contact-form">
+                    <input type="text" placeholder="Ваше имя" class="form-input" required>
+                    <input type="email" placeholder="Ваш Email" class="form-input" required>
+                    <textarea placeholder="Ваше сообщение" class="form-textarea" required></textarea>
+                    <button type="submit" class="btn btn--outline">Отправить</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+
+    <div id="notification">
+        <div class="notification-icon">☕</div>
+        <div class="notification-text">
+            <strong>Заказ оформлен!</strong>
+            <span>Мы уже начали готовить ваш кофе. Следите за статусом на странице "Заказы"</span>
+        </div>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        let cart = [];
+        const cartListEl = document.getElementById('cart-list');
+        const totalPriceEl = document.getElementById('total-price');
+        const checkoutBtn = document.getElementById('checkout-btn');
+        const modal = document.getElementById('checkout-modal');
+        const cancelBtn = document.getElementById('cancel-btn');
+        const orderForm = document.getElementById('order-form');
+        const notification = document.getElementById('notification');
+
+        // Загрузка корзины из localStorage
+        if (localStorage.getItem('cart')) {
+            cart = JSON.parse(localStorage.getItem('cart'));
+        }
+
+        function renderCart() {
+            cartListEl.innerHTML = '';
+            if (cart.length === 0) {
+                cartListEl.innerHTML = '<li class="empty-cart" style="text-align:center; padding:20px 0; color:#888;">Корзина пуста</li>';
+                totalPriceEl.textContent = '0 руб';
+                localStorage.removeItem('cart');
+                return;
+            }
+
+            let total = 0;
+            cart.forEach((item, index) => {
+                total += item.price;
+                const li = document.createElement('li');
+                li.className = 'cart-item-row';
+                li.innerHTML = `
+                    <div class="cart-item-row__info">
+                        <span class="cart-item-row__name">${item.name}</span>
+                        <span class="cart-item-row__price">${item.price} руб</span>
+                    </div>
+                    <button class="cart-item-row__remove" data-index="${index}">×</button>
+                `;
+                cartListEl.appendChild(li);
+            });
+
+            totalPriceEl.textContent = total + ' руб';
+            localStorage.setItem('cart', JSON.stringify(cart));
+
+            document.querySelectorAll('.cart-item-row__remove').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const index = parseInt(this.getAttribute('data-index'));
+                    cart.splice(index, 1);
+                    renderCart();
+                });
+            });
+        }
+
+        document.querySelectorAll('.btn-add').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const name = this.getAttribute('data-name');
+                const price = parseInt(this.getAttribute('data-price'));
+                cart.push({ name, price });
+                renderCart();
+
+                this.textContent = 'Добавлено!';
+                this.style.background = '#27ae60';
+                setTimeout(() => {
+                    this.textContent = 'Добавить';
+                    this.style.background = '';
+                }, 800);
+            });
+        });
+
+        checkoutBtn.addEventListener('click', function() {
+            if (cart.length === 0) {
+                alert('Корзина пуста. Добавьте что-нибудь!');
+                return;
+            }
+            modal.classList.add('active');
+        });
+
+        cancelBtn.addEventListener('click', function() {
+            modal.classList.remove('active');
+        });
+
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('order-name').value;
+            const phone = document.getElementById('order-phone').value;
+
+            if (!name || !phone) {
+                alert('Пожалуйста, заполните имя и телефон');
+                return;
+            }
+
+            const total = cart.reduce((sum, item) => sum + item.price, 0);
+            
+            // Создаем заказ
+            const newOrder = {
+                id: 'SC-' + Math.floor(Math.random() * 9000 + 1000),
+                items: [...cart],
+                total: total,
+                status: 'pending',
+                date: new Date().toLocaleString('ru-RU')
+            };
+
+            // Сохраняем в localStorage
+            let orders = [];
+            if (localStorage.getItem('orders')) {
+                orders = JSON.parse(localStorage.getItem('orders'));
+            }
+            orders.push(newOrder);
+            localStorage.setItem('orders', JSON.stringify(orders));
+
+            // Очищаем корзину
+            cart = [];
+            renderCart();
+            orderForm.reset();
+            modal.classList.remove('active');
+
+            // Показываем уведомление
+            notification.classList.add('show');
+            setTimeout(function() {
+                notification.classList.remove('show');
+            }, 6000);
+        });
+
+        // Инициализация
+        renderCart();
+
+        // Обработка формы отзыва в футере
+        const reviewForm = document.querySelector('.contact-form');
+        if (reviewForm) {
+            reviewForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                reviewForm.reset();
+                alert('Спасибо за отзыв!');
+            });
+        }
+    });
+    </script>
+</body>
+</html>
